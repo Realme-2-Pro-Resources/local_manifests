@@ -2,14 +2,14 @@
 <manifest>
   <remote fetch="https://github.com/Realme-2-Pro-Resources"
           name="rmx1801"
-          revision="lineage-23.2" />
+          revision="lineage-24.0" />
 
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
 
   <!-- Sync required hals / sepolicies / apps -->
-  <project path="hardware/lineage/interfaces" name="roms-experimental/android_hardware_lineage_interfaces" remote="github" revision="lineage-23.2" />
-  <project path="hardware/oppo" name="roms-experimental/android_hardware_oppo" remote="github" revision="lineage-23.2" />
-  <project path="packages/apps/DolbyAtmos" name="roms-experimental/android_packages_apps_DolbyAtmos" remote="github" revision="lineage-23.2" />
+  <project path="hardware/lineage/interfaces" name="roms-experimental/android_hardware_lineage_interfaces" remote="github" revision="lineage-24.0" />
+  <project path="hardware/oppo" name="roms-experimental/android_hardware_oppo" remote="github" revision="lineage-24.0" />
+  <project path="packages/apps/DolbyAtmos" name="roms-experimental/android_packages_apps_DolbyAtmos" remote="github" revision="lineage-24.0" />
 
   <!-- Sync devices trees -->
   <project path="device/realme/RMX1801" name="android_device_realme_RMX1801-4.19" remote="rmx1801" />
